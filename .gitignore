@@ -1,0 +1,47 @@
+# Configuración sensible
+config/config.json
+.env
+
+# Datos
+data/raw/*.csv
+data/raw/*.xlsx
+data/processed/*.csv
+data/processed/*.xlsx
+
+# Modelos
+models/*.pkl
+models/*.joblib
+
+# Logs
+logs/*.log
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+.html
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Selenium
+geckodriver.log
+chromedriver
+
+#config
+config/config.json
